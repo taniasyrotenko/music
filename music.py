@@ -1,5 +1,5 @@
 music_list = [
     'Imagine',
     'Yellow',
-    'Perfect'
+    'Someone Like You'
 ]
