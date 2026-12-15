@@ -1,6 +1,7 @@
-# Collection of relaxing music
+# Collection of pop and rock music
 music_list = [
     'Imagine',
     'Yellow',
-    'Someone Like You'
+    'Shape of You',
+    'Bohemian Rhapsody'
 ]
