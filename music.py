@@ -1,3 +1,4 @@
+# Collection of relaxing music
 music_list = [
     'Imagine',
     'Yellow',
